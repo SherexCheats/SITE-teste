@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#070609">
+  <title>Programa — SherexCheats</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="portal.css">
+  <link rel="stylesheet" href="refinement.css">
+  <link rel="stylesheet" href="platform.css">
+  <link rel="stylesheet" href="interior.css">
+  <script defer src="config.js"></script>
+  <script defer src="navigation.js"></script>
+  <script defer src="js/programa-page.js"></script>
+</head>
+<body class="portal-page">
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html#inicio"><img src="assets/mark.svg" width="32" height="32" alt="">SherexCheats</a>
+      <nav aria-label="Principal">
+        <a href="index.html#inicio">Início</a>
+        <a href="loja.html">Loja</a>
+        <a href="status.html">Status</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="account-link" href="conta.html">Minha conta</a>
+      </div>
+    </div>
+  </header>
+  <div class="space-scene" aria-hidden="true"><div class="black-hole"></div></div>
+
+  <main class="portal-main" style="max-width:920px;margin:0 auto;padding:48px 20px 80px;">
+    <section class="auth-card" style="max-width:none;">
+      <div id="prod-eyebrow" class="eyebrow">CARREGANDO...</div>
+      <h1 id="prod-name">Programa</h1>
+      <p id="prod-desc"></p>
+      <ul id="prod-features" style="margin:16px 0;padding-left:20px;display:grid;gap:6px;"></ul>
+
+      <form id="checkout-form" class="identity-form" style="margin-top:20px;max-width:420px;">
+        <label>Escolha o plano
+          <select id="plan-select" name="plan" style="padding:10px;border-radius:8px;background:#121018;color:#fff;border:1px solid rgba(255,255,255,0.16);"></select>
+        </label>
+        <label>Forma de pagamento
+          <select name="method" style="padding:10px;border-radius:8px;background:#121018;color:#fff;border:1px solid rgba(255,255,255,0.16);">
+            <option value="pix">Pix (Entrega instantânea)</option>
+            <option value="card">Cartão de Crédito</option>
+          </select>
+        </label>
+        <label>Cupom promocional (opcional: SHEREX10)
+          <input name="promo" type="text" placeholder="SHEREX10" maxlength="24">
+        </label>
+        <button class="button primary" type="submit">Comprar e gerar licença</button>
+        <p id="checkout-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

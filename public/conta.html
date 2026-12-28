@@ -1,0 +1,93 @@
+<!doctype html>
+<html data-member="true" lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#070609">
+  <title>Minha conta — SherexCheats</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="portal.css">
+  <link rel="stylesheet" href="refinement.css">
+  <link rel="stylesheet" href="motion.css">
+  <link rel="stylesheet" href="experience.css">
+  <link rel="stylesheet" href="platform.css">
+  <link rel="stylesheet" href="interior.css">
+  <script defer src="privacy.js"></script>
+  <script defer src="config.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="navigation.js"></script>
+  <script defer src="js/conta-page.js"></script>
+</head>
+<body class="portal-page">
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html#inicio" aria-label="SherexCheats início"><img src="assets/mark.svg" width="32" height="32" alt="">SherexCheats</a>
+      <nav aria-label="Principal">
+        <a href="index.html#inicio">Início</a>
+        <a href="index.html#produtos">Produtos</a>
+        <a href="index.html#como-funciona">Como funciona</a>
+        <a href="index.html#interface">Interface</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="account-link" href="conta.html">Minha conta</a>
+        <a class="button primary small" href="loja.html">Ver loja</a>
+      </div>
+      <button class="mobile-menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+  <div class="store-subnav">
+    <a href="index.html">Navegar</a>
+    <a href="loja.html">Loja</a>
+    <a href="status.html">Status</a>
+    <a href="suporte.html">Suporte</a>
+    <a href="parcerias.html">Parcerias</a>
+    <a href="guias.html">Guias</a>
+    <a class="active" href="conta.html">Minha conta</a>
+  </div>
+  <div class="space-scene" aria-hidden="true"><div class="black-hole"></div></div>
+
+  <main class="portal-main" style="max-width:1080px;margin:0 auto;padding:48px 20px 80px;display:grid;gap:24px;">
+    <section class="auth-card" style="max-width:none;">
+      <div class="eyebrow">PAINEL DO MEMBRO · SESSÃO CRIPTOGRAFADA</div>
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+        <h1 style="margin:0;">Minha conta</h1>
+        <button id="btn-logout" class="button secondary small" type="button">Sair da conta</button>
+      </div>
+      <div id="account-profile" style="margin-top:16px;color:var(--muted,#b6b0c3);">Carregando perfil...</div>
+      <form id="nickname-form" class="identity-form" style="margin-top:16px;max-width:360px;">
+        <label>Apelido na comunidade
+          <input id="nickname-input" name="nickname" type="text" minlength="2" maxlength="24" required>
+        </label>
+        <button class="button primary small" type="submit">Salvar apelido</button>
+        <p id="profile-status" role="status" style="margin:6px 0 0;"></p>
+      </form>
+    </section>
+
+    <section class="auth-card" style="max-width:none;">
+      <div class="eyebrow">PEDIDOS E LICENÇAS</div>
+      <h2 style="margin-top:4px;">Suas chaves criptografadas</h2>
+      <div id="orders-list" style="display:grid;gap:12px;margin-top:14px;">Carregando pedidos...</div>
+    </section>
+
+    <section id="nv-security" class="auth-card" style="max-width:none;" hidden>
+      <div class="eyebrow">SEGURANÇA E DEFESAS</div>
+      <h2 style="margin-top:4px;">Sessões ativas</h2>
+      <ul style="margin:12px 0;padding-left:18px;"></ul>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;">
+        <input type="text" placeholder="Código" style="display:none;">
+        <button class="button secondary small" type="button" data-action="revoke">Encerrar todas as sessões</button>
+      </div>
+      <output style="display:block;margin-top:10px;"></output>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-bottom">
+      <div class="nv-law-links"><a href="termos.html">Termos de uso</a><a href="privacidade.html">Política de privacidade</a></div>
+      <span>© 2026 SherexCheats. Todos os direitos reservados.</span>
+    </div>
+  </footer>
+</body>
+</html>

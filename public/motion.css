@@ -1,0 +1,70 @@
+/* Atmosfera e movimento */
+.space-scene {z-index:0;overflow:hidden;mask-image:none;background:radial-gradient(ellipse at 10% 45%,#4d39555c,transparent 35%),radial-gradient(ellipse at 77% 29%,#31273788,transparent 48%),#07070a}
+.portal-main,.portal-page footer {position:relative;z-index:1}
+.sky-stars {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.interface {position:relative;isolation:isolate}
+.interface:before {content:'';position:absolute;z-index:-1;inset:0;pointer-events:none;background:radial-gradient(ellipse at 65% 52%,#8043a722,transparent 67%)}
+.engine-sidebar button[aria-pressed=true] {color:#e5d6f4}
+.engine-control {color:#aaa5b5}.module-heading>span,.preview-footnote {color:#aea1b8}
+@media(min-width:1024px){.interface{max-width:1190px;grid-template-columns:27% minmax(0,1fr);gap:5%}.engine-layout{grid-template-columns:52px minmax(0,1fr)}.engine-sidebar button{justify-content:center}.engine-sidebar button span{display:none!important}.engine-sidebar:hover button span,.engine-sidebar:focus-within button:focus-visible span{display:block!important;position:absolute;left:41px;top:8px;background:#25212c;border:1px solid #55465e;padding:5px 10px;border-radius:4px;z-index:4}.engine-sidebar:hover button:not(:hover) span{display:none!important}#catalog-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.store-product-art{height:clamp(155px,14vw,205px)}}
+@media(prefers-reduced-motion:no-preference){
+ .hero-copy>*,.portal-heading {animation:motion-enter .6s ease-out backwards}.hero-copy h1{animation-delay:.07s}.hero-copy p{animation-delay:.14s}.hero-actions{animation-delay:.21s}
+ #module-content>* {animation:panel-enter .22s ease-out}.store-product,.product-art,.swatches button,.button {transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+ dialog[open]{animation:panel-enter .18s ease-out}.motion-reveal{animation:motion-enter .52s ease-out both}
+ @keyframes motion-enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+ @keyframes panel-enter{from{opacity:.3;transform:translateY(4px)}to{opacity:1;transform:none}}
+}
+@media(min-width:761px){.hero{height:clamp(625px,51vw,750px)}.hero-copy{max-width:1160px;padding:clamp(68px,7vw,110px) 20px 50px}.hero-copy .eyebrow{font-size:12px;letter-spacing:2px}.hero h1{font-size:clamp(54px,4.6vw,72px);line-height:.99;letter-spacing:-1.9px;margin:22px 0}.hero-copy p{max-width:440px;font-size:16px;font-weight:500;line-height:1.8;margin:24px 0 32px}.hero-actions .button{min-height:46px;padding:11px 24px}.stats{max-width:1008px;gap:14px;margin:-60px auto 0}.stats>div{background:linear-gradient(160deg,#0a090deF,#15101df2);min-height:114px;display:grid;align-content:center;gap:3px}.stats span{font-size:10px}.stats strong{font-size:24px;font-weight:800}.stats small{font-size:10px}}
+
+@media(prefers-reduced-motion:no-preference){
+
+
+ .space-scene:before{content:"";position:absolute;inset:-18%;background:radial-gradient(ellipse at 22% 40%,#79598932,transparent 32%),radial-gradient(ellipse at 73% 66%,#4a557f30,transparent 38%);animation:nebula-flow 22s ease-in-out infinite alternate}
+ @keyframes nebula-flow{to{transform:translate(6%,-3%) scale(1.1)}}
+ .store-product:hover{transform:translateY(-4px);box-shadow:0 12px 30px #13091b66}
+ .quick-chat[open]{animation:chat-arrival .23s cubic-bezier(.2,.75,.2,1)}
+ @keyframes chat-arrival{from{opacity:0;transform:translateY(14px) scale(.98)}}
+}
+dialog.quick-chat{z-index:100;bottom:82px;height:min(570px,calc(100dvh - 100px))}
+@media(max-width:480px){dialog.quick-chat{bottom:65px;height:min(570px,calc(100dvh - 78px))}}
+
+.chat-guest{flex:1;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:20px;text-align:center}.chat-guest p{font-size:15px;color:#d3c7db}.quick-chat-bar strong{margin-right:auto}
+@media(min-width:900px){
+ body:has(.hero) header{height:64px}
+ .hero{width:100%;max-width:none;height:clamp(620px,calc(100svh - 130px),805px);display:grid;align-items:center}
+ .hero-copy{width:100%;max-width:1272px;padding:0 28px 44px;margin:auto}
+ .hero h1{font-size:clamp(54px,3.3vw,66px)}
+ body:has(.hero) .stats{max-width:1008px}
+ dialog.quick-chat{width:350px;height:min(488px,calc(100dvh - 100px));border-radius:15px}
+ button.floating-help{width:54px;height:54px;border-radius:50%;padding:0}button.floating-help span{display:none}
+}
+
+.member-menu{position:relative;color:#eee7f5;font:600 14px/1.4 system-ui}.member-menu summary,.demo-expand{cursor:pointer;border:1px solid #514259;background:#211b29;border-radius:10px;padding:8px 12px;color:#eee7f5}.member-menu>div{position:absolute;z-index:40;right:0;top:calc(100% + 8px);min-width:185px;background:#19151f;border:1px solid #493b54;border-radius:12px;padding:5px;box-shadow:0 14px 36px #0008}.member-menu a{display:block;padding:9px 12px;color:#eee7f5}.member-menu a:hover,.member-menu a:focus-visible{background:#34243e;border-radius:6px}.account-grid section[id]{scroll-margin-top:100px}.account-grid section:target{outline:1px solid #ad88c8}.demo-expand{display:block;margin:12px 0 0 auto;font:600 13px system-ui}.preview-shell:fullscreen{width:100vw;height:100dvh;overflow:auto;padding:clamp(12px,4vw,60px);background:#121017}.preview-shell:fullscreen .engine{max-width:1100px;margin:auto}
+
+.catalog-page .portal-main{max-width:1256px;padding-top:clamp(30px,5vw,70px)}.catalog-page .portal-heading{border-bottom:1px solid #ffffff20;padding-bottom:30px;align-items:flex-end}.catalog-crumb{font-size:13px;color:#b2a8bd;margin-bottom:26px}.catalog-crumb a{color:#d3c6de}.catalog-page .portal-heading h1{font-size:clamp(42px,5vw,68px);letter-spacing:-.055em;margin:0}.catalog-page .portal-heading p{margin:7px 0}.catalog-page .portal-search{width:min(100%,380px)}.catalog-page .portal-search input{width:100%;background:#151219e8}.catalog-page #catalog-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,245px),1fr))}.catalog-page .store-product-art{height:auto;aspect-ratio:1.18;background-size:cover;background-position:66% center}.catalog-page .store-game{font-size:36px;letter-spacing:-.055em}.catalog-page .store-product-body{display:grid;gap:4px;padding:16px}.catalog-page .store-product-body h3{font-size:16px}.catalog-filters summary,.account-section summary{font-weight:700;cursor:pointer}.catalog-filters[open] summary{margin-bottom:20px}.catalog-page .store-subnav [aria-current]{color:#e6d2f8;text-decoration:underline;text-underline-offset:7px}.account-section{margin:20px 0}.account-section label{display:grid;gap:5px;margin:10px 0}.account-section form{max-width:540px}.account-section textarea{width:100%;min-height:80px}.order-row{display:grid;gap:7px;align-items:start;border-top:1px solid #483950;padding:12px 0}.order-row .button{justify-self:start}.account-section[hidden]{display:none!important}
+@media(max-width:760px){.catalog-page .portal-search{width:100%}.catalog-page .portal-heading{padding-bottom:20px;margin-bottom:14px}.catalog-page .store-layout{gap:16px}.catalog-page .store-sidebar{display:contents}.catalog-page .catalog-filters{order:-1}.catalog-page .store-sidebar .side-box:not(:first-child){display:block}.catalog-page .store-sidebar .side-box{padding:14px}.catalog-page .store-results{margin-top:10px}.catalog-page .store-product-art{aspect-ratio:1.8}.catalog-crumb{margin-bottom:12px}}
+
+#notifications>div{display:grid;gap:6px;margin-top:12px}#notifications small{color:#bdafc8}#notifications a{color:#d9b9ef}#notifications .button{justify-self:start;margin-top:10px}.account-section output{display:block;overflow-wrap:anywhere}.account-section :is(input,select,textarea){color:inherit;background:#19151e;border:1px solid #4c4056;border-radius:8px;padding:10px;font:inherit}.account-section summary{cursor:pointer}
+
+.product-overview{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px}.program-art{overflow:hidden;border-radius:14px;min-height:310px}.program-art img{width:100%;height:100%;object-fit:cover;object-position:68% center}.product-overview h1{font-size:clamp(32px,4vw,54px);line-height:1.02;margin:12px 0}.product-overview p{color:#c7becf}.product-overview dt{color:#ad9fbb;font-size:14px}.product-overview dd{margin:0 0 13px;font-weight:650}.product-overview .button{margin:4px 5px 4px 0}.program-link{display:block;border-top:1px solid #ffffff18;margin-top:6px;padding-top:10px;font-size:14px;color:#ddc4f1}
+@media(max-width:730px){.product-overview{grid-template-columns:1fr}.program-art{height:200px;min-height:0}}
+/* Trails cross the viewport independently of the scrolling star field. */
+.meteor-sky{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:2;contain:strict}
+.meteor-sky i{display:none;position:absolute;width:clamp(62px,8vw,138px);height:2px;border-radius:100%;transform-origin:right center;background:linear-gradient(90deg,transparent,#ab8dd888 55%,#f5e8ff);opacity:0}
+.meteor-sky i::after{content:"";position:absolute;right:0;top:-1px;width:4px;height:4px;border-radius:50%;background:#fff3ff;box-shadow:0 0 7px 2px #cb9cf0}
+.meteor-sky i:nth-child(1){top:14%;left:4%;--dx:54vw;--dy:26vh;--angle:20deg;--cycle:5.6s;--delay:-.4s}
+.meteor-sky i:nth-child(2){top:6%;left:49%;--dx:45vw;--dy:31vh;--angle:26deg;--cycle:7.2s;--delay:1.6s}
+.meteor-sky i:nth-child(3){top:53%;left:-8%;--dx:51vw;--dy:20vh;--angle:16deg;--cycle:7.8s;--delay:3.1s}
+@media(prefers-reduced-motion:no-preference){.meteor-sky i{display:block;animation:meteor-flight var(--cycle) linear var(--delay) infinite}.meteor-sky.paused i{animation-play-state:paused}
+@keyframes meteor-flight{0%{opacity:0;transform:translate(0,0) rotate(var(--angle)) scaleX(.45)}4%{opacity:.94}18%{opacity:.82}27%,100%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--angle)) scaleX(1)}}}
+.hero .sky-stars{z-index:0}.hero .hero-copy{position:relative;z-index:1}
+.featured-strip,#game-links{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:6px 2px 14px;scrollbar-color:#70577f transparent}
+.featured-strip .store-product{flex:0 0 clamp(225px,25vw,310px);scroll-snap-align:start;border:1px solid #49374f;border-radius:14px;overflow:hidden;background:#100c15}
+.featured-strip .store-product-art{height:206px;width:100%;background-size:cover;background-position:center}
+.game-directory{margin-top:24px}.game-directory h3{font-size:18px}.game-directory a{display:grid;grid-template-columns:52px auto;align-items:center;column-gap:12px;padding:8px 15px 8px 8px;min-width:165px;border-radius:12px;background:#19121e;border:1px solid #46344e;color:#fff;text-decoration:none;scroll-snap-align:start}
+.game-directory a:hover,.game-directory a:focus-visible{border-color:#b895cb}.game-directory img{grid-row:span 2;width:52px;height:48px;border-radius:7px;object-fit:cover}.game-directory small{color:#cabbce}
+@media(max-width:600px){.meteor-sky i:nth-child(3){display:none}.featured-strip .store-product{flex-basis:min(82vw,320px)}}
+
+.faq{position:relative;isolation:isolate}
+.hero>.eclipse-light{position:absolute;inset:0;pointer-events:none;z-index:0;background-image:url("assets/eclipse-light.svg");background-size:inherit;background-position:inherit;background-repeat:no-repeat}
+@media(prefers-reduced-motion:reduce){.hero>.eclipse-light{display:none}}

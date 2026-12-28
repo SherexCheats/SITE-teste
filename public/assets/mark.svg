@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+ <linearGradient id="ice" x2=".36" y2="1"><stop stop-color="#fffaff"/><stop offset=".46" stop-color="#d2abff"/><stop offset="1" stop-color="#894bff"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="1" x2=".9" y2="0"><stop stop-color="#6229cc"/><stop offset=".65" stop-color="#b075ff"/><stop offset="1" stop-color="#ead6ff"/></linearGradient>
+</defs>
+<path fill="url(#edge)" d="M4 56 13 12 25 5 16 49Z M38 59 47 16 60 8 51 51Z"/>
+<path fill="url(#ice)" d="M13 12 25 5 51 51 38 59Z"/>
+<path fill="#fff" opacity=".7" d="M13 12 25 5 43 37 24 9Z M47 16 60 8 48 19 45 29Z"/>
+<path fill="#5422b3" d="M13 12 21 26 19 36Z M51 51 43 37 45 28Z"/>
+<path fill="#efdfff" d="M39 2 40.7 7.4 46 9 40.7 10.6 39 16 37.3 10.6 32 9 37.3 7.4Z"/>
+</svg>

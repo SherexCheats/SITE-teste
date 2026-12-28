@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#070609">
+  <title>Suporte — SherexCheats</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="portal.css">
+  <link rel="stylesheet" href="refinement.css">
+  <link rel="stylesheet" href="platform.css">
+  <link rel="stylesheet" href="interior.css">
+  <script defer src="config.js"></script>
+  <script defer src="navigation.js"></script>
+  <script defer src="js/suporte-page.js"></script>
+</head>
+<body class="portal-page">
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html#inicio"><img src="assets/mark.svg" width="32" height="32" alt="">SherexCheats</a>
+      <nav aria-label="Principal">
+        <a href="index.html#inicio">Início</a>
+        <a href="index.html#produtos">Produtos</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="account-link" href="conta.html">Minha conta</a>
+        <a class="button primary small" href="loja.html">Ver loja</a>
+      </div>
+    </div>
+  </header>
+  <div class="store-subnav">
+    <a href="index.html">Navegar</a>
+    <a href="loja.html">Loja</a>
+    <a href="status.html">Status</a>
+    <a class="active" href="suporte.html">Suporte</a>
+    <a href="parcerias.html">Parcerias</a>
+    <a href="guias.html">Guias</a>
+    <a href="conta.html">Minha conta</a>
+  </div>
+  <div class="space-scene" aria-hidden="true"><div class="black-hole"></div></div>
+
+  <main class="portal-main" style="max-width:920px;margin:0 auto;padding:48px 20px 80px;display:grid;gap:24px;">
+    <section class="auth-card" style="max-width:none;">
+      <div class="eyebrow">CENTRAL DE ATENDIMENTO</div>
+      <h1>Abrir ticket de suporte</h1>
+      <form id="ticket-form" class="identity-form" style="margin-top:16px;">
+        <label>Categoria
+          <select name="category" style="padding:10px;border-radius:8px;background:#121018;color:#fff;border:1px solid rgba(255,255,255,0.16);">
+            <option value="Suporte Técnico">Suporte Técnico</option>
+            <option value="Pagamento / Licença">Pagamento / Licença</option>
+            <option value="HWID / Reset">HWID / Reset</option>
+          </select>
+        </label>
+        <label>Assunto
+          <input name="subject" type="text" minlength="3" maxlength="100" required placeholder="Ex: Dúvida na ativação da chave">
+        </label>
+        <label>Mensagem
+          <textarea name="message" rows="4" minlength="5" maxlength="2000" required placeholder="Descreva seu problema..." style="padding:10px;border-radius:8px;background:#121018;color:#fff;border:1px solid rgba(255,255,255,0.16);resize:vertical;"></textarea>
+        </label>
+        <button class="button primary" type="submit">Enviar ticket</button>
+        <p id="ticket-status" role="status"></p>
+      </form>
+    </section>
+
+    <section class="auth-card" style="max-width:none;">
+      <div class="eyebrow">HISTÓRICO</div>
+      <h2>Seus tickets</h2>
+      <div id="tickets-list" style="display:grid;gap:12px;margin-top:12px;">Carregando tickets...</div>
+    </section>
+  </main>
+</body>
+</html>

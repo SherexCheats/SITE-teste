@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="ion" x2="0" y2="1">
+   <stop stop-color="#592af2" stop-opacity="0"/>
+   <stop offset=".43" stop-color="#a36dff" stop-opacity=".09"/>
+   <stop offset=".75" stop-color="#be7aff" stop-opacity=".37"/>
+   <stop offset="1" stop-color="#9e41f6" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="line"><stop stop-color="#7940fd" stop-opacity="0"/><stop offset=".22" stop-color="#bd83ff"/><stop offset=".52" stop-color="#9756ff" stop-opacity=".18"/><stop offset=".77" stop-color="#d7b7ff"/><stop offset="1" stop-color="#7525ed" stop-opacity="0"/></linearGradient>
+  <path id="curve" d="M-20 306C315 623 445 312 678 474S1047 126 1470 412"/>
+ </defs>
+ <path fill="url(#ion)" d="M-20 52Q357 390 620 181T1470 75V424C1047 138 911 648 678 486S315 635-20 318Z"/>
+ <g fill="none" stroke="url(#line)">
+  <use href="#curve" opacity=".66"/>
+  <use href="#curve" transform="translate(0 -12) scale(1 1.04)" opacity=".34"/>
+  <use href="#curve" transform="translate(0 62) scale(1 .83)" opacity=".38"/>
+  <path d="M-10 342C432 709 417 199 772 440S1165 194 1450 335" opacity=".31"/>
+ </g>
+</svg>
