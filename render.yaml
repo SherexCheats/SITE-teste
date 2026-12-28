@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: sherexcheats
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ALLOW_DEV_GOOGLE_OAUTH
+        value: "false"
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: LICENSE_ENCRYPTION_KEY
+        generateValue: true
+      - key: TURSO_DATABASE_URL
+        sync: false
+      - key: TURSO_AUTH_TOKEN
+        sync: false
+      - key: MERCADOPAGO_ACCESS_TOKEN
+        sync: false
+      - key: BASE_URL
+        sync: false
